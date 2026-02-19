@@ -1,0 +1,6 @@
+#pragma once
+#define IDR_VOIDCHEAT_DLL 101
+#define IDD_MAIN 102
+#define IDC_BTN_INJECT 1001
+#define IDC_BTN_EXIT 1002
+#define IDC_STATUS_TEXT 1003
